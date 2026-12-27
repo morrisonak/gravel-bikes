@@ -35,7 +35,7 @@ GravelRig is a content-driven review site covering gravel bikes, components, and
 ## Development
 
 ```bash
-bun install
+bun install --frozen-lockfile
 bun run dev        # Start dev server
 bun run build      # Production build
 bun run deploy     # Build + deploy to Cloudflare Workers
